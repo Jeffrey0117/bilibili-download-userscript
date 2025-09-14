@@ -1,6 +1,5 @@
 // ==UserScript==
-// @name          Bilibili Download Only
-// @namespace     https://github.com/injahow/bilibili-download-only
+// @name          Bilibili DownloadX
 // @version       1.1.0
 // @description   Simple Bilibili video downloader with jQuery
 // @author        Claude Assist
