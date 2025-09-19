@@ -1,5 +1,7 @@
 # Bilibili Download Userscript
 
+![](https://storage.meteor.today/image/68ccd2991f405a4def20e626.png)
+
 A powerful userscript for downloading videos from Bilibili with an intuitive floating control panel and batch download queue system.
 
 ## 🎬 Features
